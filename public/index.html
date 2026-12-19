@@ -26,6 +26,10 @@ h1{font-size:clamp(34px,6vw,60px);font-weight:700;letter-spacing:.06em;margin-to
 .dl:focus-visible{outline:3px solid #fff;outline-offset:5px}
 .dl.off{background:transparent;color:var(--dim);border-color:var(--line);pointer-events:none}
 .note{color:var(--dim);font-size:16px;margin-top:14px}
+.dlbox{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px 36px;width:min(560px,92vw);padding:18px 24px;border:1px solid var(--line);background:rgba(8,8,8,.75);backdrop-filter:blur(4px);text-align:left}
+.dlinfo b{display:block;font-size:30px;font-weight:700;letter-spacing:.04em;line-height:1.1}
+.dlinfo span{color:var(--dim);font-size:20px}
+.dlbox .dl{padding:12px 34px;font-size:22px}
 .feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));max-width:940px;width:100%;border-top:1px solid var(--line)}
 .feats div{padding:34px 26px;border-bottom:1px solid var(--line);text-align:left}
 .feats div+div{border-left:1px solid var(--line)}
@@ -61,7 +65,13 @@ body.ready .rise:nth-child(4){transition-delay:.5s}
     <h1 class="rise">Null Music Player</h1>
     <p class="tag rise">Play your music. No clutter.</p>
     <div class="rise">
-      <a id="dl" class="dl" href="#">DOWNLOAD</a>
+      <div class="dlbox">
+        <div class="dlinfo">
+          <b>Windows</b>
+          <span>Download 64-bit</span>
+        </div>
+        <a id="dl" class="dl" href="#">DOWNLOAD</a>
+      </div>
       <p class="note" id="note"></p>
     </div>
   </section>
